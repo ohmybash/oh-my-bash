@@ -1,29 +1,6 @@
 #! bash oh-my-bash.module
-# Functions
-function ansible-version(){
-  ansible --version
-}
 
-function ansible-role-init(){
-  if ! [ -z $1] ; then
-    _omb_util_print "Ansible Role : $1 Creating...."
-    ansible-galaxy init $1
-    tree $1
-  else
-    _omb_util_print "Usage : ansible-role-init <role name>"
-    _omb_util_print "Example : ansible-role-init role1"
-  fi
-}
-
-# Aliases
-alias a='ansible '
-alias aconf='ansible-config '
-alias acon='ansible-console '
-alias aver='ansible-version'
-alias arinit='ansible-role-init'
-alias aplaybook='ansible-playbook '
-alias ainv='ansible-inventory '
-alias adoc='ansible-doc '
-alias agal='ansible-galaxy '
-alias apull='ansible-pull '
-alias aval='ansible-vault'
+# This Plugin has been deprecated and replaced by aliases/ansible, but it is kept so existing plugins=(... ansible) setups keep working.
+# Remove in the next breaking release.
+_omb_util_print "oh-my-bash: plugin 'ansible' is deprecated. Remove 'ansible' from plugins=(...) and add it to aliases=(... ansible)." >&2
+_omb_module_require_alias ansible
