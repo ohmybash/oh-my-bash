@@ -14,6 +14,8 @@ where `<ALIASES_NAME>` should be related by the name of the module to activate.
 
 See the respective pages for details.
 
+- [`ansible`](ansible.aliases.md)
+- [`cargo`](cargo.aliases.md)
 - `chmod`
 - [`debian`](debian.aliases.md)
 - [`docker`](docker.aliases.md)
@@ -22,5 +24,3 @@ See the respective pages for details.
 - `misc`
 - [`package-manager`](package-manager.aliases.md)
 - [`terraform`](terraform.aliases.md)
-- [`cargo`](cargo.aliases.md)
-- [`ansible`](ansible.aliases.md)
