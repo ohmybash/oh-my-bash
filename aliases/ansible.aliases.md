@@ -1,12 +1,12 @@
-# ansible plugin
+# Aliases `ansible`
 
 The `ansible plugin` adds several aliases for
 useful [ansible](https://docs.ansible.com/ansible/latest/index.html) commands and [aliases](#aliases).
 
-To use it, add `ansible` to the plugins array of your bashrc file:
+To use it, add `ansible` to the aliases array of your bashrc file:
 
 ```
-plugins=(... ansible)
+aliases=(... ansible)
 ```
 
 ## Aliases

@@ -1,3 +1,4 @@
+# This is a direct copy of https://github.com/ohmyzsh/ohmyzsh/blob/master/plugins/ansible/ansible.plugin.zsh
 alias a='ansible '
 alias acon='ansible-console '
 alias aconf='ansible-config '
