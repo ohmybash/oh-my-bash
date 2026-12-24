@@ -127,6 +127,15 @@ else
   SHORT_HOST=${HOST/.*}
 fi
 
+# cmd.exe exports its own prompt format (PROMPT=$P$G by default) to every child
+# process.  It is not a bash prompt, and below it would become an invisible PS1.
+case $OSTYPE in
+msys* | cygwin* | win32*)
+  if [[ $PROMPT == *'$'[ABCDEFGHLMNPQSTV_]* && $PROMPT != *'$'[\{\(]* ]]; then
+    unset -v PROMPT
+  fi ;;
+esac
+
 # Load all of the plugins that were defined in ~/.bashrc
 _omb_module_require_plugin "${plugins[@]}"
 
